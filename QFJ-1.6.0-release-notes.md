@@ -1,4 +1,6 @@
-# General
+# Points of interest
+* With [<a href='http://www.quickfixj.org/jira/browse/QFJ-781'>QFJ-781</a>] the code generation for FIX5.0 SP1/2 has been corrected. This means
+
 
 # Complete list of issues
    
