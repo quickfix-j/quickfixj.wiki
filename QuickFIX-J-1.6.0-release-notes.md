@@ -1,5 +1,8 @@
 
-        Release Notes - QuickFIX/J - Version 1.6.0
+
+# Complete list of issues
+
+Release Notes - QuickFIX/J - Version 1.6.0
     
 <h2>        Bug
 </h2>
