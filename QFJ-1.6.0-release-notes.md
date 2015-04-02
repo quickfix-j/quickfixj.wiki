@@ -1,5 +1,5 @@
 # Points of interest
-* With [<a href='http://www.quickfixj.org/jira/browse/QFJ-781'>QFJ-781</a>] the code generation for FIX5.0 SP1/2 has been corrected. This means that putting the quickfixj-all or quickfixj-messages-all JAR file into your classpath will most likely lead to PermGen errors when using the default PermGen size (at least when not using JRE8 which has Metaspace instead of PermGen).
+* With [<a href='http://www.quickfixj.org/jira/browse/QFJ-781'>QFJ-781</a>] the code generation for FIX5.0 SP1/2 has been introduced. This means that putting the quickfixj-all or quickfixj-messages-all JAR file into your classpath will most likely lead to PermGen errors when using the default PermGen size (at least when not using JRE8 which has Metaspace instead of PermGen).
 
 
 # Complete list of issues
