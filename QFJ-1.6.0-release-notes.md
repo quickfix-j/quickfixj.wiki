@@ -1,7 +1,7 @@
 # Points of interest
 * With [<a href='http://www.quickfixj.org/jira/browse/QFJ-781'>QFJ-781</a>] the code generation for FIX5.0 SP1/2 has been introduced. This means that putting the quickfixj-all or quickfixj-messages-all JAR file into your classpath will most likely lead to PermGen errors when using the default PermGen size (at least when not using JRE8 which has Metaspace instead of PermGen). To circumvent this you should either
-* * specify a higher PermGen size with the -XX:MaxPermSize JVM parameter or
-* * only put the needed message JARs into the classpath (e.g. if your application only uses FIX4.4 then quickfixj-messages-fix44 will suffice)
+** specify a higher PermGen size with the -XX:MaxPermSize JVM parameter or
+** only put the needed message JARs into the classpath (e.g. if your application only uses FIX4.4 then quickfixj-messages-fix44 will suffice)
 
 
 # Complete list of issues
