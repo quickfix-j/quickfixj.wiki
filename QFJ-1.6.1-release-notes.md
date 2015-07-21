@@ -1,7 +1,7 @@
 # Points of interest
 Mainly bug fix release to work around VerifyError when using quickfixj-all module.
 
-# Complete list of issues
+# JIRA issues
    
    
 <h2>        Bug
