@@ -3,9 +3,7 @@ Mainly bug fix release to work around VerifyError when using quickfixj-all modul
 
 # Complete list of issues
    
-
-        Release Notes - QuickFIX/J - Version 1.6.1
-    
+   
 <h2>        Bug
 </h2>
 <ul>
