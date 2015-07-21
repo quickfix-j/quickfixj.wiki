@@ -4,7 +4,9 @@ Mainly bug fix release to work around VerifyError when using quickfixj-all modul
 # included pull requests
 
 https://github.com/quickfix-j/quickfixj/pull/18
+
 https://github.com/quickfix-j/quickfixj/pull/19
+
 https://github.com/quickfix-j/quickfixj/pull/20
 https://github.com/quickfix-j/quickfixj/pull/21
 https://github.com/quickfix-j/quickfixj/pull/22
