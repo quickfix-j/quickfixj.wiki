@@ -1,5 +1,6 @@
 # Points of interest
 Mainly bug fix release.
+MINA library has been updated to 2.0.13 due to some critical bugs.
 
 # included pull requests (which are not already JIRA issues)
 
