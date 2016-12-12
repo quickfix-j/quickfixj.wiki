@@ -7,7 +7,7 @@
 
 # Contributors
 
-Many thanks to all the people who have contributed to this release (hopefully not missing someone): <br>
+Many thanks to all the people who have also contributed to this release (hopefully not missing someone): <br>
 [amichair](https://github.com/amichair) <br>
 [guidomedina](https://github.com/guidomedina) <br>
 [the-thing](https://github.com/the-thing) <br>
