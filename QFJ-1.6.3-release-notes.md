@@ -5,6 +5,21 @@
 * Bug fix release with some internal enhancements.
 * MINA library has been updated to 2.0.16 due to some critical bugs.
 
+# Contributors
+
+Many thanks to all the people who have contributed to this release (hopefully not missing someone): <br>
+[amichair](https://github.com/amichair) <br>
+[guidomedina](https://github.com/guidomedina) <br>
+[the-thing](https://github.com/the-thing) <br>
+[RockManJoe64](https://github.com/RockManJoe64) <br>
+[manureno](https://github.com/manureno) <br>
+Uwe Guenther <br>
+Youyu Shao <br>
+Mike Starkie <br>
+James Olsen <br>
+Scott Harrington <br>
+Adam MacDonald <br>
+
 
 # included pull requests / commits (which are not already JIRA issues)
 
