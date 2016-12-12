@@ -2,14 +2,21 @@
 
 **You need at least Java 7 to run QuickFIX/J.**
 
-* Mainly bug fix release.
+* Bug fix release with some internal enhancements.
 * MINA library has been updated to 2.0.16 due to some critical bugs.
 
 
+# included pull requests / commits (which are not already JIRA issues)
 
-# included pull requests (which are not already JIRA issues)
+[NoopMessageStore implementation](https://github.com/quickfix-j/quickfixj/pull/87) <br>
+[Queues drain tweak](https://github.com/quickfix-j/quickfixj/pull/81) <br>
 
+## Internal improvements / refactorings, e.g.:
 
+[Refactored and cleaned up FIXMessageDecoder](https://github.com/quickfix-j/quickfixj/commit/a0aecea3cc15b281766eac08f2c658782e2f34ad) <br>
+[FixMessageEncoder refactorings](https://github.com/quickfix-j/quickfixj/commit/3db4dc7fa7a360cf0f14ff7dabc13b55771073fa) <br>
+[Optimized decoder pattern matching and eliminated unnecessary object allocations](https://github.com/quickfix-j/quickfixj/commit/64e0d41727e093656a42c8d595fff9eb465df8ea) <br>
+... and some more
 
 
 # JIRA issues
