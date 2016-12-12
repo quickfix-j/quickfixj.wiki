@@ -14,3 +14,43 @@
 
 # JIRA issues
 
+<h2>        Bug
+</h2>
+<ul>
+<li>[<a href='http://www.quickfixj.org/jira/browse/QFJ-868'>QFJ-868</a>] -         IoSessionInitiator can&#39;t reconnect the disconnected session
+</li>
+<li>[<a href='http://www.quickfixj.org/jira/browse/QFJ-876'>QFJ-876</a>] -         Code Generator creates bad code for nested repeating groups
+</li>
+<li>[<a href='http://www.quickfixj.org/jira/browse/QFJ-882'>QFJ-882</a>] -         FIX50.xml / LegSecAltIDGrp incorrect
+</li>
+<li>[<a href='http://www.quickfixj.org/jira/browse/QFJ-884'>QFJ-884</a>] -         quickfixj-messages-fix44 is including quickfixj-messages-all
+</li>
+<li>[<a href='http://www.quickfixj.org/jira/browse/QFJ-886'>QFJ-886</a>] -         FIX44.xml InstrumentLeg Inconsistently Defined
+</li>
+<li>[<a href='http://www.quickfixj.org/jira/browse/QFJ-895'>QFJ-895</a>] -         Reconnecting initiator does not work under some circumstances
+</li>
+<li>[<a href='http://www.quickfixj.org/jira/browse/QFJ-897'>QFJ-897</a>] -         AbstractSocketAcceptor does not stop its internal IoAcceptors correctly
+</li>
+<li>[<a href='http://www.quickfixj.org/jira/browse/QFJ-903'>QFJ-903</a>] -         Infinite Loop on Malformed Message - Bad BodyLength (tag 9)
+</li>
+</ul>
+        
+<h2>        New Feature
+</h2>
+<ul>
+<li>[<a href='http://www.quickfixj.org/jira/browse/QFJ-833'>QFJ-833</a>] -         Add Slow Consumer Protection
+</li>
+<li>[<a href='http://www.quickfixj.org/jira/browse/QFJ-853'>QFJ-853</a>] -         Add ability to modify the Proxool JDBC connection pool via session settings
+</li>
+</ul>
+            
+<h2>        Improvement
+</h2>
+<ul>
+<li>[<a href='http://www.quickfixj.org/jira/browse/QFJ-821'>QFJ-821</a>] -         Quickfix/J Server should validate SSL client certificates
+</li>
+<li>[<a href='http://www.quickfixj.org/jira/browse/QFJ-851'>QFJ-851</a>] -         Include proxool-cglib in the lib/ folder of the binary (.zip) distribution
+</li>
+<li>[<a href='http://www.quickfixj.org/jira/browse/QFJ-906'>QFJ-906</a>] -         Compile QFJ 1.6.x against JDK7 and QFJ 1.7.x against JDK8
+</li>
+</ul>
