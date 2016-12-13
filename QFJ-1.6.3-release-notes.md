@@ -13,6 +13,7 @@ Many thanks to all the people who have also contributed to this release (hopeful
 [the-thing](https://github.com/the-thing) <br>
 [RockManJoe64](https://github.com/RockManJoe64) <br>
 [manureno](https://github.com/manureno) <br>
+[soliad](https://github.com/soliad) <br>
 Uwe Guenther <br>
 Youyu Shao <br>
 Mike Starkie <br>
@@ -69,6 +70,8 @@ Adam MacDonald <br>
 <h2>        Improvement
 </h2>
 <ul>
+<li>[<a href='http://www.quickfixj.org/jira/browse/QFJ-285'>QFJ-285</a>] -         Proxy support for Initiator connections
+</li>
 <li>[<a href='http://www.quickfixj.org/jira/browse/QFJ-821'>QFJ-821</a>] -         Quickfix/J Server should validate SSL client certificates
 </li>
 <li>[<a href='http://www.quickfixj.org/jira/browse/QFJ-851'>QFJ-851</a>] -         Include proxool-cglib in the lib/ folder of the binary (.zip) distribution
