@@ -2,7 +2,7 @@
 
 **You need at least Java 7 to run QuickFIX/J.**
 
-* Bug fix release with some internal enhancements.
+* Bug fix release with some internal enhancements. Especially with regard to SSL and Proxy connections for Initiators.
 * MINA library has been updated to 2.0.16 due to some critical bugs.
 
 # Contributors
