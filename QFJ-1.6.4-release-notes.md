@@ -1,5 +1,41 @@
-to be filled
+# Points of interest
 
+**You need at least Java 7 to run QuickFIX/J.**
+
+* Bug fix release with some internal enhancements.
+* Now can accept UtcTimestamp fields with higher precision. See [<a href='http://www.quickfixj.org/jira/browse/QFJ-921'>QFJ-921</a>]
+
+# Contributors
+
+Many thanks to all the people who have also contributed to this release (hopefully not missing someone, in alphabetical order): <br>
+
+https://github.com/alphafoobar <br>
+https://github.com/Arthurm1 <br>
+https://github.com/boxhead201 <br>
+https://github.com/brobits <br>
+https://github.com/chrjohn <br>
+https://github.com/damianfanaro <br>
+https://github.com/guidomedina <br>
+https://github.com/jonfreedman <br>
+https://github.com/KKostya <br>
+https://github.com/knutae <br>
+https://github.com/leonchen83 <br>
+https://github.com/soliad <br>
+
+
+# included pull requests / commits (which are not already JIRA issues)
+
+https://github.com/quickfix-j/quickfixj/pull/92 <br>
+https://github.com/quickfix-j/quickfixj/pull/93 <br>
+https://github.com/quickfix-j/quickfixj/pull/94 <br>
+https://github.com/quickfix-j/quickfixj/pull/97 <br>
+https://github.com/quickfix-j/quickfixj/pull/99 <br>
+https://github.com/quickfix-j/quickfixj/pull/100 <br>
+https://github.com/quickfix-j/quickfixj/pull/115 <br>
+https://github.com/quickfix-j/quickfixj/pull/120 <br>
+https://github.com/quickfix-j/quickfixj/pull/122 <br>
+https://github.com/quickfix-j/quickfixj/pull/123 <br>
+https://github.com/quickfix-j/quickfixj/pull/125 <br>
 
 # JIRA issues
 
