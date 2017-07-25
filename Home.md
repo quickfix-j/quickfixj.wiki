@@ -5,3 +5,5 @@
 [QuickFIX/J 1.6.2 release notes](QFJ-1.6.2-release-notes)  
 
 [QuickFIX/J 1.6.3 release notes](QFJ-1.6.3-release-notes)  
+
+[QuickFIX/J 1.6.4 release notes](QFJ-1.6.4-release-notes)  
