@@ -26,17 +26,17 @@ https://github.com/soliad <br>
 
 # included pull requests / commits (which are not already JIRA issues)
 
-https://github.com/quickfix-j/quickfixj/pull/92 <br>
-https://github.com/quickfix-j/quickfixj/pull/93 <br>
-https://github.com/quickfix-j/quickfixj/pull/94 <br>
-https://github.com/quickfix-j/quickfixj/pull/97 <br>
-https://github.com/quickfix-j/quickfixj/pull/99 <br>
-https://github.com/quickfix-j/quickfixj/pull/100 <br>
-https://github.com/quickfix-j/quickfixj/pull/115 <br>
-https://github.com/quickfix-j/quickfixj/pull/120 <br>
-https://github.com/quickfix-j/quickfixj/pull/122 <br>
-https://github.com/quickfix-j/quickfixj/pull/123 <br>
-https://github.com/quickfix-j/quickfixj/pull/125 <br>
+https://github.com/quickfix-j/quickfixj/pull/92 - QFJ-285 Proxy support fixes<br>
+https://github.com/quickfix-j/quickfixj/pull/93 - removed '(optional)' qualifier for TargetCompID from configuration docs<br>
+https://github.com/quickfix-j/quickfixj/pull/94 - Allow a custom SessionSchedule<br>
+https://github.com/quickfix-j/quickfixj/pull/97 - optimize DoubleConverter<br>
+https://github.com/quickfix-j/quickfixj/pull/99 - Update slf4j-api to 1.7.22 and maven-compiler to 3.6.1<br>
+https://github.com/quickfix-j/quickfixj/pull/100 - Whitespace removed from field number=276 (QuoteCondition)<br>
+https://github.com/quickfix-j/quickfixj/pull/115 - Treating CumQty as a double value in Banzai<br>
+https://github.com/quickfix-j/quickfixj/pull/120 - Fix for race condition when receiving logon response before logon request has been processed by MessageStore<br>
+https://github.com/quickfix-j/quickfixj/pull/122 - Support data dictionaries with verbose descriptions<br>
+https://github.com/quickfix-j/quickfixj/pull/123 - some very minor refactorings<br>
+https://github.com/quickfix-j/quickfixj/pull/125 - deprecated block() methods in SocketAcceptor and SocketInitiator<br>
 
 # JIRA issues
 
