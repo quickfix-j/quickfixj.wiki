@@ -9,3 +9,19 @@ See http://www.quickfixj.org/jira/browse/QFJ-873 <br>
 * **instead of java.util.Date we will now use java.time.LocalDate/Time classes**, this means your code probably needs adaptations (unless you are treating each field as String)
 * added config TimeStampPrecision (used for (Orig)SendingTime)which can take a value of SECONDS, MILLIS, MICROS or NANOS.
 * added new fields UtcTimeField and UtcDateField
+
+# Contributors
+
+Many thanks to all the people who have also contributed to this release (hopefully not missing someone, in alphabetical order): <br>
+
+https://github.com/chrjohn <br>
+https://github.com/guidomedina <br>
+https://github.com/jonfreedman <br>
+
+
+# included pull requests / commits (which are not already JIRA issues)
+
+https://github.com/quickfix-j/quickfixj/pull/121 <br>
+https://github.com/quickfix-j/quickfixj/pull/127 <br>
+
+# JIRA issues
