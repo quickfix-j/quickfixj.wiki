@@ -37,6 +37,7 @@ https://github.com/quickfix-j/quickfixj/pull/120 - Fix for race condition when r
 https://github.com/quickfix-j/quickfixj/pull/122 - Support data dictionaries with verbose descriptions<br>
 https://github.com/quickfix-j/quickfixj/pull/123 - some very minor refactorings<br>
 https://github.com/quickfix-j/quickfixj/pull/125 - deprecated block() methods in SocketAcceptor and SocketInitiator<br>
+https://github.com/quickfix-j/quickfixj/pull/129 - added some missing cases to Ordermatch application, prevent NPE<br>
 
 # JIRA issues
 
