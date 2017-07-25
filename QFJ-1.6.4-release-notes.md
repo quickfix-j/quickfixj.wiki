@@ -2,8 +2,11 @@
 
 **You need at least Java 7 to run QuickFIX/J.**
 
-* Bug fix release with some internal enhancements.
-* Now can accept UtcTimestamp fields with higher precision. See [<a href='http://www.quickfixj.org/jira/browse/QFJ-921'>QFJ-921</a>]
+ * Bug fix release with some improvements.
+ * Now can accept UtcTimestamp fields with higher precision (up to picoseconds).<br>
+      However, internally still milliseconds will be used. See [<a href='http://www.quickfixj.org/jira/browse/QFJ-921'>QFJ-921</a>] <br>
+      For complete support of higher resolution timestamps QFJ 1.7.0 has to be used (release date TBD).
+
 
 # Contributors
 
