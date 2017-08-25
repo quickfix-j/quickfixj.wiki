@@ -14,7 +14,7 @@ See http://www.quickfixj.org/jira/browse/QFJ-873 <br>
 
 Many thanks to all the people who have also contributed to this release (hopefully not missing someone, in alphabetical order): <br>
 
-https://github.com/Arthurm1
+https://github.com/Arthurm1 <br>
 https://github.com/chrjohn <br>
 https://github.com/guidomedina <br>
 https://github.com/jonfreedman <br>
