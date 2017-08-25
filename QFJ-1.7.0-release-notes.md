@@ -18,12 +18,13 @@ https://github.com/Arthurm1 <br>
 https://github.com/chrjohn <br>
 https://github.com/guidomedina <br>
 https://github.com/jonfreedman <br>
-
+https://github.com/traggatt <br>
 
 # included pull requests / commits (which are not already JIRA issues)
 
 https://github.com/quickfix-j/quickfixj/pull/121 <br>
 https://github.com/quickfix-j/quickfixj/pull/127 <br>
+https://github.com/quickfix-j/quickfixj/pull/130 <br>
 https://github.com/quickfix-j/quickfixj/pull/133 <br>
 https://github.com/quickfix-j/quickfixj/pull/134 <br>
 
