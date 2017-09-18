@@ -1,7 +1,8 @@
 #  **Release date to be defined!**
 
 # General
-You need at least Java 8 to run QuickFIX/J.
+You need at least Java 8 to run QuickFIX/J. <br>
+Usage of the Java 8 Date/Time API was a breaking API change, so it was decided to make this a 2.0.0 release (instead of 1.7.0).
 
 # UtcTimestamp resolution
 QuickFIX/J now can accept (up to picoseconds) and process (up to nanoseconds) UtcTimestamp fields with higher precision. <br>
