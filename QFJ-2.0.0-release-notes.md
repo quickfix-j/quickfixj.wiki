@@ -30,5 +30,7 @@ https://github.com/quickfix-j/quickfixj/pull/130 <br>
 https://github.com/quickfix-j/quickfixj/pull/133 <br>
 https://github.com/quickfix-j/quickfixj/pull/134 <br>
 https://github.com/quickfix-j/quickfixj/pull/135 <br>
+https://github.com/quickfix-j/quickfixj/pull/136 <br>
+https://github.com/quickfix-j/quickfixj/pull/137 <br>
 
 # JIRA issues
