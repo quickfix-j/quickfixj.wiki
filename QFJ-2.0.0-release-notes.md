@@ -13,23 +13,39 @@ See http://www.quickfixj.org/jira/browse/QFJ-873 <br>
 
 Many thanks to all the people who have also contributed to this release (hopefully not missing someone, in alphabetical order): <br>
 
+https://github.com/aferrandi <br>
+https://github.com/alexwibowo <br>
 https://github.com/Arthurm1 <br>
 https://github.com/chrjohn <br>
 https://github.com/guidomedina <br>
 https://github.com/jonfreedman <br>
 https://github.com/philipwhiuk <br>
+https://github.com/ruediste <br>
 https://github.com/traggatt <br>
+https://github.com/upchuck <br>
+https://github.com/welloncn <br>
 
 # included pull requests / commits (which are not already JIRA issues)
 
 https://github.com/quickfix-j/quickfixj/pull/121 <br>
+https://github.com/quickfix-j/quickfixj/pull/126 <br>
 https://github.com/quickfix-j/quickfixj/pull/127 <br>
 https://github.com/quickfix-j/quickfixj/pull/130 <br>
+https://github.com/quickfix-j/quickfixj/pull/132 <br>
 https://github.com/quickfix-j/quickfixj/pull/133 <br>
 https://github.com/quickfix-j/quickfixj/pull/134 <br>
 https://github.com/quickfix-j/quickfixj/pull/135 <br>
 https://github.com/quickfix-j/quickfixj/pull/136 <br>
 https://github.com/quickfix-j/quickfixj/pull/137 <br>
+https://github.com/quickfix-j/quickfixj/pull/138 <br>
+https://github.com/quickfix-j/quickfixj/pull/141 <br>
+https://github.com/quickfix-j/quickfixj/pull/142 <br>
+https://github.com/quickfix-j/quickfixj/pull/143 <br>
+https://github.com/quickfix-j/quickfixj/pull/144 <br>
+https://github.com/quickfix-j/quickfixj/pull/145 <br>
+https://github.com/quickfix-j/quickfixj/pull/147 <br>
+https://github.com/quickfix-j/quickfixj/pull/153 <br>
+
 
 # JIRA issues
         
