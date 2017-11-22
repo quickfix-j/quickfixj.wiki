@@ -9,6 +9,9 @@ See http://www.quickfixj.org/jira/browse/QFJ-873 <br>
 * added config TimeStampPrecision (used for (Orig)SendingTime)which can take a value of SECONDS, MILLIS, MICROS or NANOS.
 * added new fields UtcTimeField and UtcDateField
 
+# other improvements
+There are many bug fixes included. Plus it is now possible to define a SessionSchedule for a set of weekdays.
+
 # Contributors
 
 Many thanks to all the people who have also contributed to this release (hopefully not missing someone, in alphabetical order): <br>
