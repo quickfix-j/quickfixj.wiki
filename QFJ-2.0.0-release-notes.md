@@ -34,3 +34,28 @@ https://github.com/quickfix-j/quickfixj/pull/136 <br>
 https://github.com/quickfix-j/quickfixj/pull/137 <br>
 
 # JIRA issues
+        
+<h2>        Bug
+</h2>
+<ul>
+<li>[<a href='https://www.quickfixj.org/jira/browse/QFJ-902'>QFJ-902</a>] -         Logon rejected even though within session time (java.io.IOException: Stream Closed)
+</li>
+<li>[<a href='https://www.quickfixj.org/jira/browse/QFJ-933'>QFJ-933</a>] -         FieldNotFound when Logon without HeartBtInt is received - message is ignored
+</li>
+<li>[<a href='https://www.quickfixj.org/jira/browse/QFJ-934'>QFJ-934</a>] -         Message with nested repeating group and missing delimiter tag is silently ignored
+</li>
+</ul>
+        
+<h2>        New Feature
+</h2>
+<ul>
+<li>[<a href='https://www.quickfixj.org/jira/browse/QFJ-873'>QFJ-873</a>] -         Support processing higher resolution timestamps
+</li>
+</ul>
+            
+<h2>        Improvement
+</h2>
+<ul>
+<li>[<a href='https://www.quickfixj.org/jira/browse/QFJ-906'>QFJ-906</a>] -         Compile QFJ 1.6.x against JDK7 and QFJ 1.7.x against JDK8
+</li>
+</ul>
