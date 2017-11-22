@@ -13,7 +13,7 @@ See http://www.quickfixj.org/jira/browse/QFJ-873 <br>
 * There are many bug fixes included.
 * Plus it is now possible to define a SessionSchedule for a set of weekdays.
 * Reject and Logout messages have been improved and unified with regard to the rejection text and reason. The log message "Tried to send a reject while not logged on" should not happen anymore and a Logout message should be sent instead.
-
+* Removal of deprecated methods.
 
 # Contributors
 
