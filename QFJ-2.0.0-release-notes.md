@@ -27,24 +27,24 @@ https://github.com/welloncn <br>
 
 # included pull requests / commits (which are not already JIRA issues)
 
-https://github.com/quickfix-j/quickfixj/pull/121 <br>
-https://github.com/quickfix-j/quickfixj/pull/126 <br>
-https://github.com/quickfix-j/quickfixj/pull/127 <br>
-https://github.com/quickfix-j/quickfixj/pull/130 <br>
-https://github.com/quickfix-j/quickfixj/pull/132 <br>
-https://github.com/quickfix-j/quickfixj/pull/133 <br>
-https://github.com/quickfix-j/quickfixj/pull/134 <br>
-https://github.com/quickfix-j/quickfixj/pull/135 <br>
-https://github.com/quickfix-j/quickfixj/pull/136 <br>
-https://github.com/quickfix-j/quickfixj/pull/137 <br>
-https://github.com/quickfix-j/quickfixj/pull/138 <br>
-https://github.com/quickfix-j/quickfixj/pull/141 <br>
-https://github.com/quickfix-j/quickfixj/pull/142 <br>
-https://github.com/quickfix-j/quickfixj/pull/143 <br>
-https://github.com/quickfix-j/quickfixj/pull/144 <br>
-https://github.com/quickfix-j/quickfixj/pull/145 <br>
-https://github.com/quickfix-j/quickfixj/pull/147 <br>
-https://github.com/quickfix-j/quickfixj/pull/153 <br>
+https://github.com/quickfix-j/quickfixj/pull/121 - Travis CI<br>
+https://github.com/quickfix-j/quickfixj/pull/126 - Re-enabled acceptor sessions in finally block<br>
+https://github.com/quickfix-j/quickfixj/pull/127 - IntelliJ inspections corrected and some dependencies updated<br>
+https://github.com/quickfix-j/quickfixj/pull/130 - Fix for dropped logout message issue<br>
+https://github.com/quickfix-j/quickfixj/pull/132 - added create_all SQL script<br>
+https://github.com/quickfix-j/quickfixj/pull/133 - Weekday Session Schedule<br>
+https://github.com/quickfix-j/quickfixj/pull/134 - Integrated changes from #133 into DefaultSessionSchedule <br>
+https://github.com/quickfix-j/quickfixj/pull/135 - Use helper function to extract epochMillis <br>
+https://github.com/quickfix-j/quickfixj/pull/136 - fix javadoc generation for release <br>
+https://github.com/quickfix-j/quickfixj/pull/137 - changed version to 2.0.0-SNAPSHOT due to breaking API change (QFJ-873) <br>
+https://github.com/quickfix-j/quickfixj/pull/138 - Dependencies and plugins updated to latest<br>
+https://github.com/quickfix-j/quickfixj/pull/141 - additions to QFJ-933 around Exception handling <br>
+https://github.com/quickfix-j/quickfixj/pull/142 - Improve rejection messages <br>
+https://github.com/quickfix-j/quickfixj/pull/143 - minor logging changes in Session <br>
+https://github.com/quickfix-j/quickfixj/pull/144 - Removed deprecated methods <br>
+https://github.com/quickfix-j/quickfixj/pull/145 - Changed logging to use formatting anchor {} where applicable <br>
+https://github.com/quickfix-j/quickfixj/pull/147 - Better error messages in dictionary generator <br>
+https://github.com/quickfix-j/quickfixj/pull/153 - Various fixes in install.html <br>
 
 
 # JIRA issues
