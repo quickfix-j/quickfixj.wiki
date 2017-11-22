@@ -1,11 +1,14 @@
-[QuickFIX/J 1.6.0 release notes](QFJ-1.6.0-release-notes)  
+Current release: <br>
+[QuickFIX/J 2.0.0 release notes](QFJ-2.0.0-release-notes)  
 
-[QuickFIX/J 1.6.1 release notes](QFJ-1.6.1-release-notes)  
-
-[QuickFIX/J 1.6.2 release notes](QFJ-1.6.2-release-notes)  
+Older releases: <br>
+[QuickFIX/J 1.6.4 release notes](QFJ-1.6.4-release-notes)  
 
 [QuickFIX/J 1.6.3 release notes](QFJ-1.6.3-release-notes)  
 
-[QuickFIX/J 1.6.4 release notes](QFJ-1.6.4-release-notes)  
+[QuickFIX/J 1.6.2 release notes](QFJ-1.6.2-release-notes)  
 
-[QuickFIX/J 2.0.0 release notes](QFJ-2.0.0-release-notes)  
+[QuickFIX/J 1.6.1 release notes](QFJ-1.6.1-release-notes)  
+
+[QuickFIX/J 1.6.0 release notes](QFJ-1.6.0-release-notes)  
+
