@@ -7,6 +7,6 @@ Here are the files used. Just package them into a new JMH benchmark project and 
 * java -jar target/benchmarks.jar -prof gc
 
 [JMH benchmark](files/MyBenchmark.java) <br>
-[Message.java](files/Message.java) <br>
+[Message.java](files/Message.java) - the improved method is called toString2() <br>
 [FieldMap.java](files/FieldMap.java) <br>
 [NumbersCache.java](files/NumbersCache.java) <br>
