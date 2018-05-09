@@ -6,7 +6,7 @@ Here are the files used. Just package them into a new JMH benchmark project and 
 * mvn clean install
 * java -jar target/benchmarks.jar -prof gc
 
-[JMH benchmark](files/MyBenchmark.java)
-[Message.java](files/Message.java)
-[FieldMap.java](files/FieldMap.java)
-[NumbersCache.java](files/NumbersCache.java)
+[JMH benchmark](files/MyBenchmark.java) <br>
+[Message.java](files/Message.java) <br>
+[FieldMap.java](files/FieldMap.java) <br>
+[NumbersCache.java](files/NumbersCache.java) <br>
