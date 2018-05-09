@@ -12,6 +12,8 @@ Here are the files used. Just package them into a new JMH benchmark project and 
 [NumbersCache.java](files/NumbersCache.java) <br>
 
 
+Some example results where we can see that the troughput has been improved as well as the GC count and time is lower with the new method.
+
     Benchmark                                                      Mode  Cnt       Score      Error   Units
     MyBenchmark.testNewToString                                   thrpt  200  210499.265 ± 3857.339   ops/s
     MyBenchmark.testNewToString:·gc.alloc.rate                    thrpt  200     248.304 ±    4.549  MB/sec
