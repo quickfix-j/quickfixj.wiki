@@ -2,7 +2,9 @@
 
 
 # JIRA issues
-        
+
+(just for information, since all of the below issues have corresponding pull requests)
+
 <h2>        Bug
 </h2>
 <ul>
