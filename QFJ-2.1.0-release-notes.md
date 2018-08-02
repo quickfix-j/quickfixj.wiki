@@ -1,0 +1,22 @@
+...
+
+
+# JIRA issues
+        
+<h2>        Bug
+</h2>
+<ul>
+<li>[<a href='https://www.quickfixj.org/jira/browse/QFJ-888'>QFJ-888</a>] -         DefaultMessageFactory does not support FIX5.0 SP1/2
+</li>
+<li>[<a href='https://www.quickfixj.org/jira/browse/QFJ-942'>QFJ-942</a>] -         Connectors sometimes hanging in call to dispose() when stop() was called
+</li>
+<li>[<a href='https://www.quickfixj.org/jira/browse/QFJ-943'>QFJ-943</a>] -         Blocking queue writes from the MINA event loop causing delayed sends, missing heartbeats, spurious disconnects
+</li>
+</ul>
+        
+<h2>        New Feature
+</h2>
+<ul>
+<li>[<a href='https://www.quickfixj.org/jira/browse/QFJ-950'>QFJ-950</a>] -         Provide configuration to have garbled messages rejected instead of ignoring them
+</li>
+</ul>
