@@ -13,7 +13,7 @@ You need at least Java 8 to run QuickFIX/J. <br>
 Many thanks to all the people who have also contributed to this release (hopefully not missing someone, in alphabetical order): <br>
 ...
 
-# included pull requests / commits (which are not already JIRA issues)
+# included pull requests
 
 https://github.com/quickfix-j/quickfixj/milestone/7?closed=1
 
