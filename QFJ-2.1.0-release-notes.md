@@ -1,5 +1,12 @@
-...
 
+... to be completed ...
+
+# General
+You need at least Java 8 to run QuickFIX/J. <br>
+
+# improvements
+* There are many bug fixes included.
+* ...
 
 # JIRA issues
 
