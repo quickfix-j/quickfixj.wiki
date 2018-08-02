@@ -15,7 +15,7 @@ Many thanks to all the people who have also contributed to this release (hopeful
 
 # included pull requests / commits (which are not already JIRA issues)
 
-...
+https://github.com/quickfix-j/quickfixj/milestone/7?closed=1
 
 # JIRA issues
 
