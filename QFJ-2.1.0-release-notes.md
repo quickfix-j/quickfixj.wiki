@@ -1,12 +1,15 @@
-
-... to be completed ...
-
 # General
 You need at least Java 8 to run QuickFIX/J. <br>
 
 # improvements
-* There are many bug fixes included.
-* ...
+* many bug fixes/improvements
+* allocation/performance optimizations (https://github.com/charlesbr1)
+* improvements when queuing high number of incoming messages - watermark-based queue (https://github.com/mrbald)
+* support for FIX5.0SP1/2 in DefaultMessageFactory (https://github.com/ckolek)
+* added getOptionalString() and getOptionalDecimal() to FieldMap (https://github.com/egoebelbecker, https://github.com/MartyIX)
+* dynamic initiator sessions (https://github.com/andyflury)
+* garbled messages can now be rejected instead of ignored (https://github.com/chrjohn)
+
 
 # Contributors
 
