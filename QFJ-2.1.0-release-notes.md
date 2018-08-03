@@ -11,7 +11,24 @@ You need at least Java 8 to run QuickFIX/J. <br>
 # Contributors
 
 Many thanks to all the people who have also contributed to this release (hopefully not missing someone, in alphabetical order): <br>
-...
+
+https://github.com/andyflury <br>
+https://github.com/bezpredel <br>
+https://github.com/charlesbr1 <br>
+https://github.com/chrjohn <br>
+https://github.com/ckolek <br>
+https://github.com/david-gibbs-ig <br>
+https://github.com/egoebelbecker <br>
+https://github.com/Ganet <br>
+https://github.com/jasonps01 <br>
+https://github.com/jonfreedman <br>
+https://github.com/MartyIX <br>
+https://github.com/mmitya <br>
+https://github.com/mrbald <br>
+https://github.com/pbyrne413]<br>
+https://github.com/philipwhiuk <br>
+https://github.com/the-thing <br>
+https://github.com/tom-smalls <br>
 
 # included pull requests
 
