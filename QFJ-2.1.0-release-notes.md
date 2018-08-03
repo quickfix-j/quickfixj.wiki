@@ -25,7 +25,7 @@ https://github.com/jonfreedman <br>
 https://github.com/MartyIX <br>
 https://github.com/mmitya <br>
 https://github.com/mrbald <br>
-https://github.com/pbyrne413]<br>
+https://github.com/pbyrne413 <br>
 https://github.com/philipwhiuk <br>
 https://github.com/the-thing <br>
 https://github.com/tom-smalls <br>
