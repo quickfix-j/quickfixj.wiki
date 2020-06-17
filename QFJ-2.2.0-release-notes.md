@@ -1,12 +1,21 @@
 # General
 You need at least Java 8 to run QuickFIX/J. <br>
 
-# bug fixes
-This release contains bug fixes and improvements.
+This release contains bug fixes and improvements. For example:
+* TLS SNI support - https://github.com/quickfix-j/quickfixj/pull/277
+* functional adapters for Application(Extended) - https://github.com/quickfix-j/quickfixj/pull/212
+* fixed race condition on validation - https://github.com/quickfix-j/quickfixj/pull/241
+* messages are now persisted prior to sending - https://github.com/quickfix-j/quickfixj/pull/242
+* proxy authentication fix - https://github.com/quickfix-j/quickfixj/pull/296
+* corrected check for ApplVerID - https://github.com/quickfix-j/quickfixj/pull/261
+* corrected copying of custom fields in components - https://github.com/quickfix-j/quickfixj/pull/263
+* optimized memory usage for DataDictionary - https://github.com/quickfix-j/quickfixj/pull/221
+* removed unnecessary trailer and header allocation - https://github.com/quickfix-j/quickfixj/pull/229
+* reconnection attempts will no longer affect other sessions - https://github.com/quickfix-j/quickfixj/pull/255
 
 # Contributors
 
-Many thanks to all the people who have also contributed to this release (hopefully not missing someone, in alphabetical order): <br>
+Many thanks to all the people who have contributed to this release (hopefully not missing someone, in alphabetical order): <br>
 
 https://github.com/90301 <br>
 https://github.com/AndreyNudko <br>
