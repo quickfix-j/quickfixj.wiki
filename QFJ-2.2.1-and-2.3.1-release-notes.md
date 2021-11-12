@@ -7,7 +7,7 @@ Please upgrade to this version especially when your application can be publicly 
 
 # Contributors
 
-Thanks to [@amarchanka](https://github.com/amarchanka) and [@akrus](https://github.com/akrus) to highlight the issue.
+Thanks to [@amarchanka](https://github.com/amarchanka) and [@akrus](https://github.com/akrus) for highlighting the issue.
 
 # included pull requests / issues
 
