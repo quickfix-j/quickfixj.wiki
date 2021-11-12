@@ -1,5 +1,5 @@
 Current release: <br>
-[QuickFIX/J 2.2.1 and 2.3.1 release notes](QFJ-2.2.1-2.3.0-release-notes)  
+[QuickFIX/J 2.2.1 and 2.3.1 release notes](QFJ-2.2.1-and-2.3.0-release-notes)  
 
 Older releases: <br>
 [QuickFIX/J 2.3.0 release notes](QFJ-2.3.0-release-notes)  
